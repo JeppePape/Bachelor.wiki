@@ -4,7 +4,7 @@ The script voxl-mpa_to_euroc.py. Converts px4 drone logs into the euroc MAV form
 
 To run the script: `voxl-mpa_to_euroc.py /path/to/your/data/my_sequence_01`
 
-voxl-mpa format:
+voxl-mpa log format:
 ```
 <sequence_name>/
   tracking/
