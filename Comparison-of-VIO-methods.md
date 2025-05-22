@@ -1,0 +1,1 @@
+Comparison of VIO methods bachelor project wiki page. 
