@@ -1,3 +1,5 @@
+The script voxl-mpa_to_euroc.py. Converts px4 drone logs into the euroc MAV format. The script expects a folder containing a tracking and imu_apps folder. The data from the drone should be collected with `voxl-logger --preset_odometry`
+
 voxl-mpa format:
 ```
 <sequence_name>/
